@@ -4,9 +4,11 @@
 
 PerfPilot runs Google Lighthouse on any page, ranks what is holding it back by the time it costs visitors, and writes every fix in plain English, with steps for the platform the site is built on. Then it turns the result into a report a non-technical client can actually read.
 
+**Live demo:** [perfpilot-eight.vercel.app](https://perfpilot-eight.vercel.app) · [sample audit](https://perfpilot-eight.vercel.app/audit?demo=1) · [sample client report](https://perfpilot-eight.vercel.app/report)
+
 ![PerfPilot home page with the load timeline](screenshots/hero.png)
 
-> This repository is a showcase. The source code is kept in a private repository. For a walkthrough, a live demo or a speed audit of your own site, see [Contact](#contact).
+> This repository is a showcase. The source code is kept in a private repository. For a walkthrough or a speed audit of your own site, see [Contact](#contact).
 
 ---
 
