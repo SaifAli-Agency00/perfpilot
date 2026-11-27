@@ -4,7 +4,7 @@
 
 PerfPilot runs Google Lighthouse on any page, ranks what is holding it back by the time it costs visitors, and writes every fix in plain English, with steps for the platform the site is built on. Then it turns the result into a report a non-technical client can actually read.
 
-**Live demo:** [perfpilot-eight.vercel.app](https://perfpilot-eight.vercel.app) · [sample audit](https://perfpilot-eight.vercel.app/audit?demo=1) · [sample client report](https://perfpilot-eight.vercel.app/report)
+**Live demo:** [perfpilot-tool.vercel.app](https://perfpilot-tool.vercel.app) · [sample audit](https://perfpilot-tool.vercel.app/audit?demo=1) · [sample client report](https://perfpilot-tool.vercel.app/report)
 
 ![PerfPilot home page with the load timeline](screenshots/hero.png)
 
