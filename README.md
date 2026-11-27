@@ -32,7 +32,9 @@ PerfPilot is the tool I wanted: one URL in, a ranked list of causes out, each on
 
 **Real-visitor data.** When Google has Chrome UX Report data for the page (or, failing that, the whole site), PerfPilot shows whether real visitors pass Core Web Vitals alongside the lab test.
 
-**A client-ready report.** One click turns the audit into a clean, printable report with your name and contact on it. Save it as a PDF and send it.
+**Who does each fix.** Every fix is labelled as a quick settings change, a job for a developer, or a hosting change, so the site owner knows what they can do themselves and what to hand over.
+
+**A client-ready report.** One click turns the audit into a clean, printable report with your logo, your name and a "Book a call" button. Save it as a PDF, or copy a share link: the whole report travels inside the link, so nothing is stored on a server.
 
 <p align="center">
   <img src="screenshots/report.jpg" alt="Printable client report" width="720">
@@ -103,7 +105,7 @@ Typography: Barlow Semi Condensed for numbers and headings, Public Sans for read
 
 ## Status
 
-Working: web app, client report, CLI, Markdown/JSON export, demo mode.
+Working: web app, branded client report with share links, CLI, Markdown/JSON export, demo mode. Tested live against real WordPress and Shopify sites.
 Next: saved audit history, before/after comparisons for a site over time, and batch audits from a CSV of URLs.
 
 ## Contact
